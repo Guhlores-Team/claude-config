@@ -71,3 +71,7 @@ if [ "$ok" -ne 1 ] || [ ! -e "$DIR/install.sh" ]; then
 fi
 
 bash "$DIR/install.sh"
+
+# The second model. Never a reason to stop the environment from starting; /codex installs it when this fails.
+timeout 120 bash "$DIR/codex/codex.sh" setup </dev/null || log "Codex is not installed; /codex will try again."
+exit 0

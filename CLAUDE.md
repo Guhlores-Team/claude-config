@@ -7,6 +7,9 @@ Lean by design — every line here costs tokens in every session. Add sparingly.
 - Done means verified: run the project's tests/lint and report real output, not assumptions.
 - Small, reviewable commits; imperative messages; never commit secrets or generated noise.
 
+- Two models: for non-trivial changes whoever builds, the other checks before merge. `/codex` runs OpenAI Codex.
+  Skip it when the user is not signed in and has not asked for it.
+
 ## Code
 - Match the surrounding style and idiom; don't introduce dependencies without flagging it.
 - Comments only for constraints the code can't express. No commented-out code.

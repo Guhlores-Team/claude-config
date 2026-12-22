@@ -34,6 +34,7 @@ blocked, copy the pieces into the project's own `.claude/` directory instead.
 | Automation | `hooks/format-on-edit.sh` | PostToolUse hook formats every edited file with the project's own formatter — eliminates the "fix lint" round trip and the tokens it burns. |
 | Delegation | `agents/scout.md` (Haiku), `agents/verifier.md` (Sonnet) | Verbose work (codebase sweeps, test runs) happens in cheap, disposable contexts; only conclusions return to the main session. |
 | Workflows | `commands/` | `/plan` (design before code), `/tdd` (failing test first), `/ship` (verify → self-review → commit → PR), `/catchup` (token-cheap session bootstrap). |
+| Second model | `codex/codex.sh`, `/codex` | OpenAI Codex on your ChatGPT subscription reviews Claude's work, or builds while Claude reviews. Each new cloud session asks for a one-time sign-in code. |
 | Awareness | `statusline.sh` | Model · dir · branch+dirty · context remaining — context is the resource that matters; watch it continuously. |
 
 The loop these create: **`/catchup` → `/plan` → implement (scout for searches, hooks keep

@@ -26,7 +26,8 @@ link statusline.sh
 link commands
 link agents
 link hooks
+link codex
 
-chmod +x "$REPO_DIR"/hooks/*.sh "$REPO_DIR"/statusline.sh
+chmod +x "$REPO_DIR"/hooks/*.sh "$REPO_DIR"/statusline.sh "$REPO_DIR"/codex/codex.sh
 
 echo "Done. Start a new Claude Code session to pick up the config."
